@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chosung.oryunote.net/sitemap.xml
